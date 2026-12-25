@@ -75,12 +75,14 @@ Currently learning the Two Pointers pattern through fundamental array and string
 | [0011-container-with-most-water](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0283-move-zeroes) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
