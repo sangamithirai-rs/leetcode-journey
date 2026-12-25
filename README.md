@@ -74,6 +74,7 @@ Currently learning the Two Pointers pattern through fundamental array and string
 | [0001-two-sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0015-3sum) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0283-move-zeroes) |
 ## Two Pointers
@@ -82,6 +83,7 @@ Currently learning the Two Pointers pattern through fundamental array and string
 | [0011-container-with-most-water](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
@@ -101,4 +103,8 @@ Currently learning the Two Pointers pattern through fundamental array and string
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0125-valid-palindrome) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
