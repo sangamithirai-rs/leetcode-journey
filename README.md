@@ -73,10 +73,12 @@ Currently learning the Two Pointers pattern through fundamental array and string
 | ------- |
 | [0001-two-sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0015-3sum) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0015-3sum) |
 ## Greedy
 |  |
 | ------- |
@@ -85,4 +87,8 @@ Currently learning the Two Pointers pattern through fundamental array and string
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0001-two-sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
