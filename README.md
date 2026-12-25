@@ -71,6 +71,7 @@ Currently learning the Two Pointers pattern through fundamental array and string
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0011-container-with-most-water) |
 ## Two Pointers
 |  |
@@ -80,4 +81,8 @@ Currently learning the Two Pointers pattern through fundamental array and string
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/sangamithirai-rs/leetcode-journey/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
